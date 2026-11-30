@@ -54,3 +54,44 @@ body{background:linear-gradient(130deg,#bfeaf5,#dff6f7 45%,#cfecf3);color:var(--
 /* PWA install button shown only when the browser supports the install prompt */
 .pwa-install { border: 1px solid #00a59e; border-radius: 12px; background: #e9fbf7; color:#086d70; padding: 9px 11px; font-weight: 700; cursor:pointer; font-size: 12px; margin-left:auto; margin-right:8px; white-space:nowrap; }
 .pwa-install[hidden] { display:none !important; }
+
+
+/* MediTrace V4 - gold premium mode, active only after Explore Premium (Demo) */
+body.premium-active{--navy:#563c0a;--teal:#9a6b11;--green:#8a6518;background:linear-gradient(130deg,#fff3cc,#e8d39c 55%,#fff9e8);}
+body.premium-active .app{background:linear-gradient(160deg,#fff7e0,#fffdf8 52%,#fff4d1);}
+body.premium-active .top{background:#fffbf0;border-color:#eedba9;}
+body.premium-active .iconbtn{background:#fff0c7;}
+body.premium-active .bottom{background:#fffaec;border-color:#e7d4a5;}
+body.premium-active .nav.active{color:#a46a0a;}
+body.premium-active .card{border-color:#f0dfb7;box-shadow:0 5px 18px #98702213;}
+body.premium-active .primary{background:linear-gradient(120deg,#b27814,#d6a62d);color:#fff;}
+body.premium-active .progress b{background:linear-gradient(90deg,#d3a42c,#a67116);}
+body.premium-active .outline{border-color:#bc9137;color:#80560c;background:#fffdf6;}
+body.premium-active .linkbtn,body.premium-active .back{color:#8b620e;}
+body.premium-active .welcome-icon{background:linear-gradient(130deg,#b77c19,#e7bf51);}
+body.premium-active .title-icon{background:#fff0c9;color:#906213;}
+body.premium-active .today-card,body.premium-active .next-card,body.premium-active .progress-card{background:linear-gradient(120deg,#ffffff,#fff5d7);border-color:#efdba8;}
+body.premium-active .premium-current{background:linear-gradient(115deg,#ffe8a5,#e8b84e);border-color:#c99a32;}
+.premium-dashboard{color:#463517;}
+.gold-hero{background:linear-gradient(123deg,#65400d,#ae771b 54%,#edcb6c);border-radius:20px;color:white;padding:22px 19px;box-shadow:0 10px 24px #9c711d25;position:relative;overflow:hidden}
+.gold-hero:after{content:'✦';position:absolute;right:8px;top:-42px;font-size:170px;color:#ffffff0a;pointer-events:none}
+.gold-hero h1{font-size:27px;margin:7px 0}.gold-hero em{font-style:normal;color:#ffe39b}.gold-hero p{margin:5px 0 12px;font-size:14px}.gold-eyebrow{font-size:10px;font-weight:850;letter-spacing:1.2px;text-transform:uppercase;color:#98701b}.gold-hero .gold-eyebrow{color:#ffebaf}
+.gold-member{display:inline-flex;background:#fff4cf29;border:1px solid #fff6d755;border-radius:99px;padding:7px 10px;font-size:12px;font-weight:700}
+.gold-device{background:#fffdf8!important;padding:14px 12px!important}.gold-section-head{display:flex;align-items:start;justify-content:space-between;gap:8px}.gold-section-head h2{margin:3px 0 6px;font-size:18px;color:#664910}.gold-device-tag{background:#faedc5;color:#86620d;border-radius:25px;padding:5px 9px;font-weight:800;font-size:11px;white-space:nowrap}
+.pillbox-stage{position:relative;max-width:400px;margin:-5px auto -19px;user-select:none}.pillbox-stage>img{display:block;width:100%;height:auto;object-fit:contain;pointer-events:none}
+.pillbox-tap-zones{position:absolute;left:4.5%;width:91%;top:43%;height:22%;display:grid;grid-template-columns:repeat(7,1fr);gap:0}
+.pillbox-hotspot{background:transparent;border:2px solid transparent;border-radius:12px;min-width:0;min-height:40px;touch-action:manipulation;cursor:pointer}
+.pillbox-hotspot.selected{border-color:#fef9d6;box-shadow:0 0 0 2px #bd8928,0 0 18px 3px #ffe270b0;background:#fff6a10d}
+.pillbox-hotspot:focus-visible{outline:3px solid #614400;outline-offset:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.gold-tap-hint{font-size:12px;text-align:center;color:#7d621d;margin:4px 0 11px}
+.gold-day-tabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin-top:10px}
+.gold-day{font-size:11px;font-weight:800;border-radius:9px;background:#fff7dc;border:1px solid #e6d49f;color:#8b6518;padding:10px 0;min-width:0}
+.gold-day.selected{background:linear-gradient(140deg,#c49123,#ffe5a4);border-color:#a87c18;color:#4e3508}
+.gold-schedule{background:#fffefa!important}.gold-count{background:#fff1c4;color:#6c5011;border-radius:50px;padding:5px 8px;font-weight:800;font-size:11px;white-space:nowrap;margin-top:10px}
+.gold-alert-summary{border-radius:11px;background:#fff0d8;border:1px solid #f0c37d;color:#83510e;font-size:12px;padding:10px;line-height:1.4}
+.gold-dose{padding:13px 0;border-top:1px solid #eedeb9}.gold-dose-head{display:flex;align-items:center;gap:9px}.gold-pill-icon{width:33px;height:33px;background:#fff2d2;display:grid;place-items:center;border-radius:9px}.gold-dose-name{min-width:0;flex:1}.gold-dose-name strong{display:block;color:#513c16;font-size:14px}.gold-dose-name span{display:block;color:#806f4e;font-size:12px}.gold-dose-time{font-size:12px;font-weight:800;color:#7e5413;white-space:nowrap}
+.expiry-chip{display:inline-block;font-size:11px;font-weight:750;margin:9px 0 5px;padding:6px 9px;border-radius:8px;line-height:1.35}.expiry-chip.expired{background:#ffe4e4;color:#a11d22}.expiry-chip.warning{background:#fff0c3;color:#885600}.expiry-chip.safe{background:#e8f7e7;color:#26632c}.expiry-chip.unknown{background:#f0f0ee;color:#656565}
+.gold-med-actions{display:flex;align-items:center;justify-content:space-between;gap:9px}.gold-taken{border:1px solid #bc9739;border-radius:8px;background:#ffedbb;color:#6b4d0e;font-weight:750;font-size:12px;padding:8px}
+.gold-edit{width:100%;margin-top:12px;font-size:12px}.gold-empty{padding:20px 5px;color:#83683e;font-size:13px}.gold-info{background:#fffaec!important}.gold-info p{font-size:13px;line-height:1.5;color:#84693a}.gold-demo-btn{width:100%;font-size:12px;white-space:normal}.gold-free{width:100%;margin-top:11px}
+@media(max-width:370px){.gold-day{font-size:10px}.gold-device{padding:11px 7px!important}.pillbox-hotspot{border-radius:6px}.gold-hero h1{font-size:24px}}

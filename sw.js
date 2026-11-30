@@ -1,4 +1,4 @@
-const CACHE = 'meditrace-pwa-v1';
+const CACHE = 'meditrace-pwa-v4-gold';
 const ASSETS = ['./', './index.html', './style.css', './script.js', './pwa.js', './manifest.webmanifest', './images/meditrace.png', './images/solumed.png', './images/splash.png', './images/pillbox.png', './images/icon-192.png', './images/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
